@@ -87,3 +87,4 @@ managed_components/
 *.txt
 !CMakeLists.txt
 !**/CMakeLists.txt
+**/.vscode/
